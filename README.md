@@ -1,6 +1,6 @@
-![Rajan Dangi — Full-stack developer](assets/rajan-dangi.svg)
+![Rajan Dangi — Senior Full-Stack Developer](assets/rajan-dangi.svg)
 
-I’m Rajan, a developer based in Adelaide, Australia. I build web apps with **Laravel, WordPress, and React** and write tools to keep them running.
+I’m Rajan, a Senior Full-Stack Developer based in Adelaide, Australia. I build web apps with **Laravel, WordPress, and React** and write tools to keep them running.
 
 I’ve worked on banking and payment systems, Moodle learning platforms, and private AI assistants that use the OpenAI API to answer questions from documents.
 
