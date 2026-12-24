@@ -24,5 +24,3 @@ Even if the panel’s database is gone, you can reconnect from a fresh install o
 
 - [Dependency injection in PHP](https://docs.rajandangi.com.np/php/dependency-injection/) — What changes when you pass a payment provider into a class instead of creating it inside?
 - [JavaScript closures and timers](https://docs.rajandangi.com.np/javascript/setTimeout-and-closures/) — Why does a loop with five timers print the same number five times?
-
-[More snippets on GitHub Gist](https://gist.github.com/rajandangi)
