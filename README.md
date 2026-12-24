@@ -1,26 +1,49 @@
 ![Rajan Dangi — Senior Full-Stack Developer](assets/rajan-dangi.svg)
 
-I’m Rajan, a Senior Full-Stack Developer based in Adelaide, Australia. I build web apps with **Laravel, WordPress, and React** and write tools to keep them running.
+<p align="center">
+  <img src="assets/icons/php.svg" width="7%" alt="PHP" title="PHP">&nbsp;
+  <img src="assets/icons/laravel.svg" width="7%" alt="Laravel" title="Laravel">&nbsp;
+  <img src="assets/icons/javascript.svg" width="7%" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="assets/icons/typescript.svg" width="7%" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="assets/icons/nodejs.svg" width="7%" alt="Node.js" title="Node.js">&nbsp;
+  <img src="assets/icons/react.svg" width="7%" alt="React" title="React">&nbsp;
+  <img src="assets/icons/postgresql.svg" width="7%" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+  <img src="assets/icons/docker.svg" width="7%" alt="Docker" title="Docker">
+</p>
 
-I’ve worked on banking and payment systems, Moodle learning platforms, and private AI assistants that use the OpenAI API to answer questions from documents.
+I’m Rajan, a **Senior Full-Stack Developer** in Adelaide, Australia. I build web apps with **PHP, Laravel, Node.js, and React**, design databases, and manage Linux servers.
 
-[Portfolio](https://www.rajandangi.com.np/) · [LinkedIn](https://www.linkedin.com/in/rajan-dangi-091783146/) · [Upwork](https://www.upwork.com/freelancers/~01c87e97175b6a0978) · [Notes](https://docs.rajandangi.com.np/)
+[LinkedIn](https://www.linkedin.com/in/rajan-dangi-091783146/) · [Portfolio](https://www.rajandangi.com.np/) · [Notes](https://docs.rajandangi.com.np/) · [Upwork](https://www.upwork.com/freelancers/~01c87e97175b6a0978)
 
-## What happens if you lose your hosting dashboard?
+[![Barectl v1.0 — 91 of 91 server scenarios passed](assets/barectl.svg)](https://github.com/rajandangi/barectl)
 
-With [**Barectl**](https://github.com/rajandangi/barectl), your sites and scheduled jobs keep running. I’m building this open-source hosting panel in Python and Django for people who run PHP, WordPress, and Laravel sites.
+**Your sites keep running even if you lose the hosting dashboard.** I built [Barectl](https://github.com/rajandangi/barectl) so a fresh install can rediscover your PHP sites over SSH.
 
-Even if the panel’s database is gone, you can reconnect from a fresh install over SSH. Barectl reads the server’s Linux configuration to find your sites and services again, with no agent to install or database to import.
+[View test results](https://github.com/rajandangi/barectl/blob/main/docs/v1.0-qualification.md#build-browser-and-native-results) · [How recovery works](https://github.com/rajandangi/barectl/blob/main/docs/recovery-guarantees.md#matrix)
 
-[Server discovery](https://github.com/rajandangi/barectl/blob/main/docs/architecture.md#state-and-discovery) · [Recovery tests](https://github.com/rajandangi/barectl/blob/main/docs/recovery-guarantees.md#matrix)
+## Selected projects
 
-## More projects
+- [**Tickets Please**](https://github.com/rajandangi/tickets-please) · Laravel API with [ticket ownership checks](https://github.com/rajandangi/tickets-please/blob/main/app/Policies/V1/TicketPolicy.php).
+- [**Baiṭhak (बैठक)**](https://github.com/rajandangi/baithak-nextjs) · Video meetings built with Next.js and TypeScript.
+- [**WP GitHub Release Updater**](https://github.com/rajandangi/wp-gh-release-updater) · Plugin updates with [token redaction tests](https://github.com/rajandangi/wp-gh-release-updater/blob/main/tests/LoggerRedactionTest.php).
 
-- [**WP GitHub Release Updater**](https://github.com/rajandangi/wp-gh-release-updater) is a Composer library that lets WordPress admins update plugins on demand from public or private GitHub releases.
-- [**Baiṭhak (बैठक)**](https://github.com/rajandangi/baithak-nextjs) takes its name from the Nepali word for a gathering. I built this video calling app with Next.js, TypeScript, and Stream.
-- [**Tickets Please**](https://github.com/rajandangi/tickets-please) is a Laravel API that uses token permissions and ticket ownership to decide who can edit or delete a support ticket.
+<details>
+<summary><strong>Stack and experience</strong></summary>
 
-## From my notebook
+- **PHP** — Laravel, WordPress, Moodle
+- **JavaScript & TypeScript** — Node.js, React, Next.js
+- **Databases** — MySQL, MariaDB, PostgreSQL, MongoDB
+- **Server management** — Linux, Nginx, Apache, Docker, CI/CD, backups and recovery
 
-- [Dependency injection in PHP](https://docs.rajandangi.com.np/php/dependency-injection/) — What changes when you pass a payment provider into a class instead of creating it inside?
-- [JavaScript closures and timers](https://docs.rajandangi.com.np/javascript/setTimeout-and-closures/) — Why does a loop with five timers print the same number five times?
+I’ve worked on banking and payment systems, learning platforms, and private AI assistants that use the OpenAI API.
+
+</details>
+
+<details>
+<summary><strong>Technical writing</strong></summary>
+
+- [Dependency injection in PHP](https://docs.rajandangi.com.np/php/dependency-injection/)
+- [Node.js, libuv, and the event loop](https://docs.rajandangi.com.np/nodejs/libuv-and-event-loop/)
+- [JavaScript closures and timers](https://docs.rajandangi.com.np/javascript/setTimeout-and-closures/)
+
+</details>

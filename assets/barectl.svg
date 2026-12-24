@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-labelledby="title">
+  <title id="title">Barectl v1.0 — 91 of 91 server scenarios passed</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#091f32"/><stop offset=".68" stop-color="#163652"/><stop offset="1" stop-color="#26536a"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".85" y2="1">
+      <stop stop-color="#6696a4"/><stop offset="1" stop-color="#274660"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 20 40 0 80 20 40 40Z" fill="none" stroke="#92dce1" opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="246" rx="18"/></clipPath>
+    <g id="server" stroke="#8aebdd" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0 0 93-46 186 0 93 46Z" fill="url(#top)"/>
+      <path d="M0 0 93 46V78L0 32Z" fill="#193b57"/>
+      <path d="M93 46 186 0V32L93 78Z" fill="#0c2439"/>
+      <path d="M14 23 52 42" stroke="#82b3c2" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="75" cy="53" r="4" fill="#ffd099" stroke="none"/>
+      <path d="M110 54v9m10-14v9m10-14v9m10-14v9m10-14v9m10-14v9m10-14v9" stroke="#548199" stroke-width="4"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="246" fill="url(#sky)"/>
+    <path fill="url(#grid)" d="M600 0H1200V246H600Z"/>
+    <path d="M748 168 850 219 1016 136M1093 126 1210 65M1093 164 1210 222" fill="none" stroke="#ffc794" stroke-width="4" stroke-dasharray="8 9"/>
+    <!-- A terminal connected to a stack of managed servers -->
+    <g transform="translate(682 41) skewY(12)" stroke-linejoin="round">
+      <rect x="8" y="-6" width="171" height="115" rx="10" fill="#376687" stroke="#86bfcf" stroke-width="3"/>
+      <rect width="171" height="115" rx="10" fill="#0a2037" stroke="#a2d6e3" stroke-width="3"/>
+      <path d="M1 28H170" stroke="#466b8a" stroke-width="2"/>
+      <g fill="#ffbd8a"><circle cx="15" cy="15" r="4"/><circle cx="28" cy="15" r="4"/><circle cx="41" cy="15" r="4"/></g>
+      <path d="m25 52 17 13-17 13m28 1h22" fill="none" stroke="#89ecdc" stroke-width="7"/>
+    </g>
+    <use href="#server" x="927" y="150"/>
+    <use href="#server" x="927" y="108"/>
+    <use href="#server" x="927" y="66"/>
+    <path d="m987 69 22 11 46-23" stroke="#ffe1ad" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="58" y="111" font-weight="700" font-size="78" letter-spacing="-2" fill="#fff8e9">Barectl</text>
+      <rect x="337" y="60" width="105" height="55" rx="15" fill="#30485d"/>
+      <text x="389" text-anchor="middle" y="99" font-size="33" fill="#ffcd9c">v1.0</text>
+      <text x="60" y="181" font-size="38" fill="#f1f8fb"><tspan font-weight="700" fill="#90f1d6">91/91</tspan> server scenarios passed</text>
+    </g>
+  </g>
+</svg>
