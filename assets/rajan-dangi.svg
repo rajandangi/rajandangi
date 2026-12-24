@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title">
+  <title id="title">Rajan Dangi — Senior Full-Stack Developer</title>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <radialGradient id="sky" cx="74%" cy="60%" r="58%" gradientTransform="translate(0 -0.72) scale(1 2.2)">
+      <stop stop-color="#ffbe83"/>
+      <stop offset=".26" stop-color="#ba736b"/>
+      <stop offset=".52" stop-color="#425577"/>
+      <stop offset=".79" stop-color="#193953"/>
+      <stop offset="1" stop-color="#0b2238"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff6c7"/>
+      <stop offset="1" stop-color="#ffb16c"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".2" y2="1">
+      <stop stop-color="#fff5d9"/>
+      <stop offset=".65" stop-color="#f2b18c"/>
+      <stop offset="1" stop-color="#b97478"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-4 15 2-1-5 11 4-2-6 13 5-2-7 13 6-2-8 14h26L5 45l6 2-7-13 5 2-6-13 4 2-5-11 2 1Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 22) scale(.72)"/>
+      <use href="#pine" x="13" y="6"/>
+      <use href="#pine" transform="translate(26 21) scale(.8)"/>
+      <use href="#pine" transform="translate(36 31) scale(.58)"/>
+      <use href="#pine" transform="translate(46 16) scale(.9)"/>
+      <use href="#pine" transform="translate(63 -10) scale(1.3)"/>
+      <use href="#pine" transform="translate(81 20) scale(.8)"/>
+    </g>
+    <path id="glint" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <!-- Night sky -->
+    <g fill="#fff4d5">
+      <use href="#glint" x="540" y="48"/>
+      <use href="#glint" x="693" y="109"/>
+      <use href="#glint" x="1113" y="68"/>
+      <path stroke="#ffeac9" stroke-width="2.6" stroke-linecap="round" opacity=".7"
+        d="M54 46h0m124 9h0m129-26h0m108 19h0m65 38h0m99-61h0m12 116h0m30-69h0m61-25h0m37 19h0m72-51h0m-15 75h0m25-29h0m160-27h0m88 27h0m36-42h0m95 22h0M1149 99h0M154 239h0m285-7h0m62-29h0m41 46h0m112-83h0"/>
+      <path d="M700 22 600 64l-4-1Z" opacity=".78"/>
+      <circle cx="598" cy="63" r="2.3"/>
+    </g>
+    <circle cx="875" cy="139" r="87" fill="#ffd098" opacity=".13"/>
+    <circle cx="875" cy="139" r="72" fill="url(#sun)"/>
+    <path fill="#ffce9e" opacity=".68" d="M696 135h77l29-5h53l-27 4 69 3H709ZM990 93h73l19-4h37l-11 4h60l-30 3h-118ZM643 171h104l-17 3H618Z"/>
+    <!-- Distant ridges and the sunlit west faces -->
+    <path fill="#945e6d" d="M473 306 638 209l37-17 22 4 48-33 26 12 44-31 12 2 25-19 29 14 24-2 20 11 129-12 59-30 24 14 63-18v216H473Z"/>
+    <path fill="#474c6a" d="M345 320 568 259l67-26 43-11 84-34 40-8 119-27 76-49 27 19 16-5 47 27 35-11 50-51 28 17v220Z"/>
+    <path fill="url(#ice)" d="m1096 160 26-26 50-51-21 39-14 7-7 12 18-9-25 25Z"/>
+    <path fill="#283e59" d="m535 301 112-70 68-24 74-49 22 1 30-24 25 4 31-20 22-25 16-5 36-42 22 17 13 23 17 9 48 61 20-9 16 7 45-23 48 20v168H535Z"/>
+    <path fill="url(#ice)" d="m637 241 78-34 74-49 22 1 30-24 25 4 31-20 22-25 16-5 36-42-12 40-12 12 3 8-35 30 11-4-14 21-34 16 14-18-27 12-18 23 5-20-35 20-23 2-35 20 19-21-42 22-7-1Z"/>
+    <path fill="#bb7e7a" d="m971 47 22 17 13 23 17 9 48 61-36-31-13-3-29-37-6-2Zm-15 74 9-19 1 26-10 17 21-13-47 44 9-17-32 26Zm-108 24-26 24 16-22-31 24 5-9 29-27Z"/>
+    <path fill="#fff0ce" d="m971 47-22 36-22 15 6-6-34 29 20-27 16-5Zm-77 82-29 24 4-11-28-7 25 4 31-20Z"/>
+    <path fill="#162e47" d="m971 47 2 40 12 17-3 11 25 29-14-8 27 42-22-9-12 7-44 50 162-33-67-41-34-47-19-15Zm-185 158 31-7 37-21-8 12 30-13 21-7-42 35-59 17Z"/>
+    <!-- Foothills -->
+    <path fill="#1b4559" d="m271 320 178-28 118-23 65-21 48 2 85-23 57 2 64-17 76-23 36-3 62-25 54 8 86-42v193Z"/>
+    <path fill="#0f3446" d="m0 248 71 17 53 3 134 30 92 4 170-23 78 5 113-22 47-19 76 9 86-26 55-3 71-16 77-35 77-12v160H0Z"/>
+    <g fill="#091f32">
+      <path d="M0 272 145 294 261 307 387 301 548 309 668 291 762 294 869 265 920 267 1030 232 1101 217 1200 198V320H0Z"/>
+      <use href="#grove" transform="translate(659 268) scale(.45)"/>
+      <use href="#grove" transform="translate(747 273) scale(.4)"/>
+      <use href="#grove" transform="translate(801 252) scale(.51)"/>
+      <use href="#grove" transform="translate(841 233) scale(.64)"/>
+      <use href="#grove" transform="translate(893 223) scale(.78)"/>
+      <use href="#grove" transform="translate(950 214) scale(.65)"/>
+      <use href="#grove" transform="translate(1001 190) scale(.83)"/>
+      <use href="#grove" transform="translate(1062 166) scale(.96)"/>
+      <use href="#grove" transform="translate(1130 129) scale(1.45)"/>
+      <use href="#grove" transform="translate(-6 238) scale(.75)"/>
+      <use href="#grove" transform="translate(53 256) scale(.58)"/>
+    </g>
+    <text x="65" y="153" font-family="Arial, Helvetica, sans-serif" font-size="86" letter-spacing="-3" font-weight="700" fill="#fff8e9">Rajan Dangi</text>
+    <path d="m72 190 12 10-12 10m20 0h15" stroke="#ffb584" stroke-width="5" fill="none"/>
+    <text x="128" y="211" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#ffd1a2">Senior Full-Stack Developer</text>
+  </g>
+</svg>
